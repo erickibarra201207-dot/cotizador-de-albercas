@@ -1,0 +1,12 @@
+# Nunca subir secretos ni datos de clientes
+.env
+*.env*
+credentials*
+*secret*
+*.pem
+*.key
+app.db
+*.db
+*.sqlite*
+datos-clientes/
+cotizaciones-reales/
